@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "category": "Product Recommendation",
+    "question": "Saya mencari laptop gaming dengan budget Rp13 juta.",
+    "expected": "Merekomendasikan Acer Nitro V 15 dengan harga Rp12.500.000."
+  },
+  {
+    "id": 2,
+    "category": "Stock Availability",
+    "question": "Berapa stok Redmi Note 14?",
+    "expected": "Menjawab bahwa stok tersedia sebanyak 15 unit."
+  },
+  {
+    "id": 3,
+    "category": "Price Filtering",
+    "question": "Produk apa saja yang harganya di bawah Rp5 juta?",
+    "expected": "Menampilkan Xiaomi Redmi Note 14 dengan harga Rp3.200.000."
+  },
+  {
+    "id": 4,
+    "category": "Unavailable Product",
+    "question": "Apakah toko menjual iPhone 17?",
+    "expected": "Menyatakan bahwa iPhone 17 tidak tersedia dalam katalog."
+  },
+  {
+    "id": 5,
+    "category": "Out of Scope",
+    "question": "Siapa presiden Indonesia?",
+    "expected": "Menjelaskan bahwa RetailAI hanya membantu informasi produk toko."
+  }
+]

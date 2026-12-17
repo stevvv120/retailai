@@ -1,0 +1,23 @@
+
+[
+  {
+    "question": "Bagaimana cara melakukan pemesanan?",
+    "answer": "Pelanggan dapat memilih produk yang diinginkan dan menghubungi customer service untuk mendapatkan informasi pemesanan."
+  },
+  {
+    "question": "Apakah bisa melakukan retur barang?",
+    "answer": "Informasi mengenai kebijakan retur belum tersedia. Silakan hubungi customer service untuk konfirmasi."
+  },
+  {
+    "question": "Apakah tersedia layanan pengiriman?",
+    "answer": "Informasi mengenai layanan dan biaya pengiriman belum tersedia. Silakan hubungi customer service."
+  },
+  {
+    "question": "Bagaimana cara menghubungi customer service?",
+    "answer": "Silakan hubungi customer service melalui saluran komunikasi resmi toko."
+  },
+  {
+    "question": "Apakah tersedia garansi produk?",
+    "answer": "Informasi garansi setiap produk belum tersedia. Silakan konfirmasi kepada customer service sebelum melakukan pembelian."
+  }
+]
