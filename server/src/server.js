@@ -1,3 +1,4 @@
+
 require("dotenv").config();
 
 const express = require("express");
@@ -5,16 +6,19 @@ const cors = require("cors");
 
 const app = express();
 const PORT = process.env.PORT || 5000;
+
 const chatRoutes = require("./routes/chatRoutes");
 const productRoutes = require("./routes/productRoutes");
-
 
 // Middleware
 app.use(cors());
 app.use(express.json());
+
+// Routes
 app.use("/api/chat", chatRoutes);
 app.use("/api/products", productRoutes);
-// Health check endpoint
+
+// Health check
 app.get("/", (req, res) => {
   res.json({
     success: true,
@@ -23,13 +27,12 @@ app.get("/", (req, res) => {
   });
 });
 
-// Server
-app.listen(PORT, () => {
-  console.log(`RetailAI server running on http://localhost:${PORT}`);
-});
+// Export Express app for Vercel
+module.exports = app;
 
-console.log("Server process is active");
-
-setInterval(() => {
-  console.log("Server heartbeat");
-}, 10000);
+// Run local server only during development
+if (process.env.NODE_ENV !== "production") {
+  app.listen(PORT, () => {
+    console.log(`RetailAI server running on port ${PORT}`);
+  });
+}
